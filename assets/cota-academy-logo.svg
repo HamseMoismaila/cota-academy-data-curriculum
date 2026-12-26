@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" role="img" aria-label="COTA Academy Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Card Background -->
+  <rect x="4" y="4" width="672" height="172" rx="20" fill="url(#bgGrad)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Emblem Circle (Globe + Data Bars) -->
+  <g transform="translate(36, 26)">
+    <circle cx="64" cy="64" r="56" fill="#0B1220" stroke="url(#accentGrad)" stroke-width="4"/>
+    <!-- Subtle Globe Grid -->
+    <ellipse cx="64" cy="64" rx="26" ry="52" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="12" y1="64" x2="116" y2="64" stroke="#1E3A5F" stroke-width="1.5"/>
+    <line x1="22" y1="38" x2="106" y2="38" stroke="#1E3A5F" stroke-width="1.2"/>
+    <line x1="22" y1="90" x2="106" y2="90" stroke="#1E3A5F" stroke-width="1.2"/>
+
+    <!-- Rising Data Analytics Bars -->
+    <rect x="33" y="68" width="12" height="28" rx="3" fill="#38BDF8"/>
+    <rect x="50" y="54" width="12" height="42" rx="3" fill="#2DD4BF"/>
+    <rect x="67" y="40" width="12" height="56" rx="3" fill="#10B981"/>
+    <rect x="84" y="28" width="12" height="68" rx="3" fill="#34D399"/>
+
+    <!-- Trend Line -->
+    <polyline points="39,62 56,48 73,34 90,22" fill="none" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="22" r="4" fill="#10B981" stroke="#F8FAFC" stroke-width="2"/>
+  </g>
+
+  <!-- Brand Text -->
+  <text x="184" y="74" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="44" font-weight="800" letter-spacing="2" fill="#FFFFFF">
+    COTA <tspan fill="#10B981">ACADEMY</tspan>
+  </text>
+
+  <!-- Somali Tagline -->
+  <text x="186" y="108" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#38BDF8">
+    Barashada Falanqaynta Xogta · Af-Soomaali &amp; English
+  </text>
+
+  <!-- English Subtitle -->
+  <text x="186" y="136" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">
+    Peer-Led Data Analytics Curriculum — SQL · Python · Tableau · Data Storytelling
+  </text>
+</svg>

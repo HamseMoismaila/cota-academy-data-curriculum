@@ -1,0 +1,26 @@
+order_id,order_date,city,category,product,units_sold,unit_price_usd,payment_method,customer_segment
+ORD-1001,2024-01-05,Hargeisa,Electronics,Solar Power Bank,12,28.50,ZAAD,Small Business
+ORD-1002,2024-01-08,Mogadishu,Electronics,4G WiFi Router,8,55.00,EVC Plus,Consumer
+ORD-1003,2024-01-12,Garowe,Office Supplies,Thermal Receipt Printer,5,72.00,Sahal,Small Business
+ORD-1004,2024-01-15,hargeisa,Electronics,USB-C Hub,20,18.00,ZAAD,Consumer
+ORD-1005,2024-01-19,Bosaso,Networking,Ethernet Switch 8-Port,6,42.00,Sahal,Enterprise
+ORD-1006,2024-01-24,Berbera,Electronics,Solar Power Bank,15,28.50,ZAAD,Small Business
+ORD-1007,2024-02-02,Mogadishu,Networking,4G WiFi Router,14,55.00,EVC Plus,Small Business
+ORD-1008,2024-02-06,Kismayo,Office Supplies,Barcode Scanner,9,39.00,EVC Plus,Small Business
+ORD-1009,2024-02-11,Hargeisa,Networking,Outdoor Access Point,4,115.00,ZAAD,Enterprise
+ORD-1010,2024-02-14,Garowe,Electronics,Laptop Stand,,24.00,Sahal,Consumer
+ORD-1011,2024-02-20,Mogadishu,Electronics,Solar Power Bank,18,28.50,EVC Plus,Consumer
+ORD-1012,2024-02-25,Bosaso,Office Supplies,Thermal Receipt Printer,7,72.00,Sahal,Small Business
+ORD-1013,2024-03-03,Hargeisa,Electronics,4G WiFi Router,11,55.00,ZAAD,Small Business
+ORD-1014,2024-03-07,Berbera,Networking,Ethernet Switch 8-Port,10,42.00,ZAAD,Enterprise
+ORD-1015,2024-03-12,mogadishu,Office Supplies,Barcode Scanner,6,39.00,EVC Plus,Small Business
+ORD-1016,2024-03-18,Kismayo,Electronics,Solar Power Bank,13,28.50,EVC Plus,Consumer
+ORD-1017,2024-03-22,Hargeisa,Office Supplies,Thermal Receipt Printer,9,72.00,ZAAD,Small Business
+ORD-1018,2024-03-29,Garowe,Networking,Outdoor Access Point,3,115.00,Sahal,Enterprise
+ORD-1019,2024-04-04,Mogadishu,Electronics,USB-C Hub,25,18.00,EVC Plus,Consumer
+ORD-1020,2024-04-09,Bosaso,Electronics,4G WiFi Router,9,,Sahal,Small Business
+ORD-1021,2024-04-14,Hargeisa,Networking,Ethernet Switch 8-Port,8,42.00,ZAAD,Enterprise
+ORD-1022,2024-04-18,Berbera,Office Supplies,Barcode Scanner,11,39.00,ZAAD,Small Business
+ORD-1023,2024-04-23,Mogadishu,Networking,Outdoor Access Point,5,115.00,EVC Plus,Enterprise
+ORD-1024,2024-04-28,Kismayo,Electronics,Laptop Stand,10,24.00,EVC Plus,Consumer
+ORD-1025,2024-04-30,Hargeisa,Electronics,Solar Power Bank,16,28.50,ZAAD,Small Business
